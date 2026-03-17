@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+pvlib
+scipy>=1.11.4
+requests
+requests_cache
+openmeteo_requests
+retry 
+plotly
+
+
+
